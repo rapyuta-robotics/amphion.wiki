@@ -27,7 +27,7 @@ const coreInstance = new Core(
 ```
 
 ## Scene
-Extends THREE.Scene.
+Extends [THREE.Scene](https://threejs.org/docs/#api/en/scenes/Scene).
 
 ### Usage
 ```
