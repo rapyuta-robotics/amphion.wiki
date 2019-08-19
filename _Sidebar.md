@@ -1,5 +1,5 @@
 ### About
-[What is Amphion](https://github.com/rapyuta-robotics/amphion/wiki)
+[What is Amphion](https://github.com/rapyuta-robotics/amphion/wiki)  
 [Supported message types](https://github.com/rapyuta-robotics/amphion/wiki/Supported-message-types)
 
 ### Contents
