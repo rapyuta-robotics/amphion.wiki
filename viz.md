@@ -8,8 +8,9 @@ const vizInstance = new ClassName(
   options
 );
 
-scene.addVisualization(vizInstance);
+viewer.addVisualization(vizInstance);
 ```
+For the full syntax on viewer and ros, checkout [the basic example](https://github.com/rapyuta-robotics/amphion/blob/devel/examples/basic/index.es6) in examples folder
 
 ## Available classes
 
