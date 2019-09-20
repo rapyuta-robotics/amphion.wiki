@@ -90,6 +90,7 @@ For the full syntax on viewer and ros, checkout [the basic example](https://gith
 ### Marker
 **Message type**  
 `visualization_msgs/Marker`
+<br /><br />
 
 ### Interactive Marker
 **Message type**  
