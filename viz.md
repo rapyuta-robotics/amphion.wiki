@@ -89,4 +89,31 @@ For the full syntax on viewer and ros, checkout [the basic example](https://gith
 
 ### Marker
 **Message type**  
-`visualization_msgs/Marker`  
+`visualization_msgs/Marker`
+
+### Interactive Marker
+**Message type**  
+`visualization_msgs/InteractiveMarkerInit`
+
+`visualization_msgs/InteractiveMarkerUpdate`
+
+`visualization_msgs/InteractiveMarkerFeedback`
+
+**Signature**
+```js
+new Amphion.InteractiveMarkers(
+  ros,
+  initTopicName,
+  { camera, orbitControlsToDisableWhileDragging, renderer, scene },
+  {
+    feedbackTopicName: {
+      name: "string",
+      messageType: "visualization_msgs/InteractiveMarkerFeedback"
+    },
+    updateTopicName: {
+      name: "string",
+      messageType: "visualization_msgs/InteractiveMarkerUpdate"
+    }
+  }
+);
+```
